@@ -1,0 +1,6 @@
+Hi
+I am your guid to the file handeling
+There are three cases in file handaling:
+1.Read
+2.Write
+3.Append
