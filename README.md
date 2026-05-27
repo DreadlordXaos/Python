@@ -1,0 +1,1 @@
+This repository contains my foundational Python code from my learning phase. It includes basic implementations of data structures in Python, along with solutions to a few practice problems to help me become familiar with them. The repository also covers the basics of file handling and CSV file handling, including data entry operations and related tasks.  
